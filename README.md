@@ -6,7 +6,7 @@ Conventional TWRP-style product tree for the Samsung Galaxy A20s (`a20s`), targe
 
 This fork retains the device-specific boot image, DTBO, partition, recovery init, USB, and Qualcomm configuration from [TeamWin/android_device_samsung_a20s](https://github.com/TeamWin/android_device_samsung_a20s). The product has been converted from the legacy Omni product name to `twrp_a20s`.
 
-The kernel source is declared as `kernel/samsung/a20s` and is fetched through `omni.dependencies`. The recovery build also uses the device's custom Samsung boot-image make rules.
+The kernel source is declared as `kernel/samsung/a20s` and is fetched through `omni.dependencies` from the TeamWin A20s kernel fork (`sky` branch). That kernel repository labels its source WIP/broken, so a successful device-tree configuration does not guarantee the kernel itself will compile. The recovery build also uses the device's custom Samsung boot-image make rules.
 
 ## Build
 
